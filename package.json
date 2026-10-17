@@ -1,0 +1,17 @@
+{
+  "name": "squill",
+  "version": "0.0.1",
+  "description": "A desktop database notebook. The notebook is a markdown file in your repo.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "node --watch engine/main.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test 'engine/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2"
+  }
+}
